@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab Maya Pembuatan Biodiesel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <b class="logo">⚗️ Lab Maya</b>
+  <nav id="menu">
+    <button data-p="home">Beranda</button>
+    <button data-p="materi">Materi</button>
+    <button data-p="alat">Alat</button>
+    <button data-p="sim">Praktikum</button>
+    <button data-p="kuis">Kuis</button>
+    <button data-p="hasil">Hasil</button>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="page on hero">
+  <div class="heroTxt">
+    <span class="tag">Simulasi untuk SMK Kelas X PPLG</span>
+    <h1>LAB MAYA PEMBUATAN BIODIESEL</h1>
+    <h2>Simulasi Pembuatan Biodiesel dari Minyak Jelantah</h2>
+    <p>Biodiesel adalah bahan bakar terbarukan yang dibuat dari minyak nabati lewat reaksi transesterifikasi. Minyak jelantah (minyak goreng bekas) adalah limbah dapur yang masih bisa diolah menjadi bahan baku alternatif, sehingga mengurangi limbah sekaligus menghasilkan energi.</p>
+    <div class="row">
+      <button class="btn" onclick="go('sim')">▶ Mulai Praktikum</button>
+      <button class="btn alt" onclick="go('materi')">📖 Pelajari Materi</button>
+    </div>
+    <div class="warn">⚠️ Ini simulasi pendidikan. Metanol dan KOH berbahaya dan <b>tidak boleh</b> dicoba sendiri. Praktik nyata hanya di laboratorium dengan guru dan alat pelindung diri.</div>
+  </div>
+  <div class="heroArt" id="heroArt"></div>
+</section>
+
+<section id="materi" class="page">
+  <h2 class="ttl">📖 Materi Pembelajaran</h2>
+  <div class="grid" id="materiGrid"></div>
+</section>
+
+<section id="alat" class="page">
+  <h2 class="ttl">🔬 Pengenalan Alat Laboratorium</h2>
+  <p class="sub">Klik alat atau bahan untuk melihat fungsinya.</p>
+  <div class="grid" id="alatGrid"></div>
+  <h3 class="ttl2">Bahan</h3>
+  <div class="grid" id="bahanGrid"></div>
+  <div class="info" id="alatInfo">Pilih salah satu alat atau bahan.</div>
+</section>
+
+<section id="sim" class="page">
+  <h2 class="ttl">🧫 Simulasi Praktikum</h2>
+  <div class="warn small">⚠️ Semua proses hanya simulasi virtual, bukan panduan eksperimen mandiri.</div>
+  <div class="bar"><div id="prog"></div></div>
+  <div class="steps" id="steps"></div>
+  <div class="labgrid">
+    <div class="bench">
+      <div class="meters">
+        <div>🌡️ Suhu <b id="mTemp">27</b> °C</div>
+        <div>⏱️ Waktu <b id="mTime">00:00</b></div>
+        <div>🧪 pH <b id="mPh">-</b></div>
+      </div>
+      <div id="stage"></div>
+      <div class="row ctr">
+        <button class="btn" id="bStart">▶ Mulai</button>
+        <button class="btn alt" id="bPause">⏸ Jeda</button>
+        <button class="btn alt" id="bResume">⏯ Lanjut</button>
+        <button class="btn red" id="bReset">↺ Ulangi</button>
+      </div>
+    </div>
+    <div class="side">
+      <div class="guide"><b>🧭 Panduan</b><p id="guide"></p></div>
+      <div id="panel"></div>
+      <button class="btn" id="next" style="display:none"></button>
+    </div>
+  </div>
+</section>
+
+<section id="kuis" class="page">
+  <h2 class="ttl">📝 Evaluasi Pembelajaran</h2>
+  <div id="quiz"></div>
+</section>
+
+<section id="hasil" class="page">
+  <h2 class="ttl">🏁 Hasil Akhir Praktikum</h2>
+  <div id="result"></div>
+</section>
+</main>
+
+<div id="toast"></div>
+<div id="modal"><div class="mbox">
+  <h3>⚠️ Peringatan Keselamatan</h3>
+  <p><b>Metanol</b> beracun, mudah terbakar, dan uapnya berbahaya. <b>KOH</b> bersifat korosif dan dapat melukai kulit dan mata. Pemanasan campuran juga berisiko.</p>
+  <p>Lab Maya hanya <b>simulasi virtual</b>. Jangan mencampur atau memanaskan bahan kimia sendiri. Praktik nyata wajib dilakukan di laboratorium dengan pengawasan guru, jas lab, kacamata, sarung tangan, dan ventilasi baik.</p>
+  <button class="btn" onclick="$('#modal').classList.remove('on')">Saya Mengerti</button>
+</div></div>
+<footer>Lab Maya Biodiesel • Media pembelajaran SMK PPLG • Hanya simulasi edukasi</footer>
+<script src="app.js"></script>
+</body>
+</html>
